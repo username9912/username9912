@@ -77,4 +77,4 @@ Pre-token launch radar ranking 197 protocols by implied value from a fitted cap 
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,git,github" alt="HTML, CSS, JavaScript, TypeScript, Node.js, Git, GitHub" />
 </p>
 
-<img src="assets/footer-pixel.jpg" width="100%" alt="" />
+<img src="assets/footer-forge.jpg" width="100%" alt="" />
