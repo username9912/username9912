@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" width="100%" alt="Newt, PixelForge on make.fun. Forging web apps, games and pixel worlds with AI agents." />
+<img src="assets/banner-pixel.jpg" width="100%" alt="Newt, PixelForge on make.fun. Forging web apps, games and pixel worlds with AI agents." />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2DD4BF&center=true&vCenter=true&width=720&lines=Forging+web+apps+and+pixel+games;Shipping+data+dashboards+that+stay+honest;Built+with+AI+agents%2C+checked+by+hand" alt="Forging web apps and pixel games. Shipping data dashboards that stay honest. Built with AI agents, checked by hand." />
@@ -77,4 +77,4 @@ Pre-token launch radar ranking 197 protocols by implied value from a fitted cap 
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,git,github" alt="HTML, CSS, JavaScript, TypeScript, Node.js, Git, GitHub" />
 </p>
 
-<img src="assets/footer.jpg" width="100%" alt="" />
+<img src="assets/footer-pixel.jpg" width="100%" alt="" />
